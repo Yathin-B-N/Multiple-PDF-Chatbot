@@ -1,0 +1,7 @@
+streamlit           # Used to build the web UI for the application
+PyPDF2              # Used to read and extract text from PDF files
+langchain           # Used to build LLM workflows (RAG, chains, prompts)
+python-dotenv       # Used to load environment variables from a .env file
+faiss-cpu           # Used for fast vector similarity search (embeddings)
+openai              # Used to access OpenAI LLM and embedding APIs
+huggingface_hub     # Used to download and use models from Hugging Face
