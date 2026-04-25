@@ -1,5 +1,4 @@
 from dotenv import load_dotenv
-
 from Project.UserInterface.UI import UserInterface
 
 def main():
@@ -12,4 +11,3 @@ def main():
 if __name__ == '__main__':
     main()
 
-# See PyCharm help at https://www.jetbrains.com/help/pycharm/

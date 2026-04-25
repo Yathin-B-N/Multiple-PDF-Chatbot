@@ -6,6 +6,7 @@ faiss-cpu           # Used for fast vector similarity search (embeddings)
 openai              # Used to access OpenAI LLM and embedding APIs
 huggingface_hub
 langchain-community
+tiktoken
 
 # LLM providers
 openai>=1.10,<2.0
