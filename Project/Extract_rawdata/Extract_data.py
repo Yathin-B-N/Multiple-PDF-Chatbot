@@ -8,5 +8,6 @@ class ExtractRawData():
         for doc in pdf_docs:
             pdf_reader = PdfReader(doc)
             for page in pdf_reader.pages:
-                text += page.extract_text()
+                # text += page.extract_text()
+                text += page.extract_text() or ""
         return text
