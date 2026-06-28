@@ -1,13 +1,16 @@
-streamlit           # Used to build the web UI for the application
-PyPDF2              # Used to read and extract text from PDF files
-langchain           # Used to build LLM workflows (RAG, chains, prompts)
-python-dotenv       # Used to load environment variables from a .env file
-faiss-cpu           # Used for fast vector similarity search (embeddings)
-openai              # Used to access OpenAI LLM and embedding APIs
-huggingface_hub
-langchain-community
-tiktoken
+streamlit
 
-# LLM providers
-openai>=1.10,<2.0
-google-generativeai>=0.4,<0.8
+PyPDF2
+
+python-dotenv
+
+langchain
+langchain-core
+langchain-community
+langchain-text-splitters
+
+langchain-google-genai
+
+faiss-cpu
+
+google-generativeai
